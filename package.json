@@ -32,24 +32,24 @@
     "report": "allure generate allure-results --clean -o allure-report && allure open allure-report"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
-    "@cucumber/cucumber": "^13.2.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@cucumber/cucumber": "^13.3.0",
     "@cucumber/gherkin": "42.0.0",
     "@cucumber/messages": "34.2.0",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.48.1",
-    "@types/node": "^22.20.4",
-    "allure-commandline": "^2.46.1",
-    "allure-cucumberjs": "^3.13.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.20.7",
+    "allure-commandline": "^2.46.2",
+    "allure-cucumberjs": "^3.15.0",
     "allure-playwright": "^3.0.5",
-    "eslint": "^10.11.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-playwright": "^2.12.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-playwright": "^2.12.2",
     "jiti": "^2.7.0",
-    "mysql2": "^3.24.5",
-    "prettier": "^3.9.9",
+    "mysql2": "^3.26.0",
+    "prettier": "^3.10.1",
     "tsx": "^4.23.15",
     "typescript": "~6.0",
-    "typescript-eslint": "^8.71.0"
+    "typescript-eslint": "^8.74.0"
   }
 }
